@@ -4,7 +4,7 @@
   <link href="https://www.coros.com">
    <text>COROS</text>
   </link>
-  <time>2026-12-17T23:40:10Z</time>
+  <time>2026-12-27T11:18:23Z</time>
   <coros_edit>1</coros_edit>
  </metadata>
  <wpt lat="24.5963770" lon="121.0067140">
@@ -25,7 +25,7 @@
  </wpt>
  <wpt lat="24.6268264" lon="121.0094907">
   <ele>183</ele>
-  <name>CP6</name>
+  <name>CP5</name>
   <extensions>
    <coros_type>1</coros_type>
    <coros_flag>0</coros_flag>
