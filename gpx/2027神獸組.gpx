@@ -48,8 +48,8 @@
   </extensions>
  </wpt>
  <wpt lat="24.4709207" lon="120.9769390">
-  <ele>0</ele>
-  <name>補給 02</name>
+  <ele>573</ele>
+  <name>CP2</name>
   <extensions>
    <coros_type>1</coros_type>
    <coros_flag>0</coros_flag>
